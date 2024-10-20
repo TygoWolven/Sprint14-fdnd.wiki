@@ -1,6 +1,6 @@
 ## Feedback van de opdrachtgever: *(Justus Sturkenboom)*
-**Question** <br>
-*Answer*
+**Vraag van ons** <br>
+*Antwoord van de opdrachtgever*
 
 **Voorstel van een feature: Zodra er op de sprint-knop geklikt wordt, klapt er een carrousel uit waarbij alle sprints zichtbaar worden.** <br>
 *Het idee om alle sprints te weergeven naast de huidige knoppen is een vet idee! Maar niet voor op de homepagina, daarvoor is het te uitgebreid. Dit zou wel leuk kunnen staan op bijvoorbeeld de detailpagina.*
